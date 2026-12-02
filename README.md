@@ -19,9 +19,7 @@ Experienced in leading cross-functional technical teams from 0-to-1 launch to sc
 
 ### Open-Source Research & Code
 
-* **[evals](https://github.com/dr-armani/evals)** — Which quasi-experimental method best measures the impact of a new manager or AI agent on a single store? Seven methods (ITS, DiD, SC, SDiD, OLS, Ridge, Lasso) tested on real sales of 45 Walmart stores with a known injected effect, over 3,780 placebo runs per method. Ridge and Lasso are the most accurate; SDiD is the least biased.
-* **[SDiD](https://github.com/dr-armani/SDiD)** — Synthetic difference-in-differences for pay for performance: a bonus for home runs above a counterfactual built from peer players, plus a toolkit for testing estimators on data with a known effect.
-* **[finance-rag](https://github.com/dr-armani/finance-rag)** — A simple RAG pipeline built with LangChain.
+* **[evals](https://github.com/dr-armani/evals)** — Which quasi-experimental method best measures the impact of a new manager or AI agent on a single store? Seven methods (ITS, DiD, SC, SDiD, OLS, Ridge, Lasso) tested on real sales of 45 Walmart stores with a known injected effect, over 3,780 placebo runs per method. Ridge and Lasso are the most accurate; SDiD is the least biased.  
 * **[rnn-lstm-transformer](https://github.com/dr-armani/rnn-lstm-transformer)** — Forecasting stock prices with transformers and LSTMs: a comparative analysis.
 * **[autonomous-inventor](https://github.com/dr-armani/autonomous-inventor)** — A Claude skill that invents hardware and automation designs through a structured process.
 
