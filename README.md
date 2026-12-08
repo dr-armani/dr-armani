@@ -7,7 +7,7 @@ Experienced in leading cross-functional technical teams from 0-to-1 launch to sc
 
 ---
 
-### Featured Systems & Architectures
+### Featured Projects 
 
 * **[AI Arbitration Platform](https://github.com/just-bots/ai-arbitration-python)** — A multimodal RAG agent and an LLM pipeline for contract dispute determination; all open-sourced.
 * **[PaperScore](https://paperscore.org/)** — Manuscript evaluation platform powered by custom LLM pipelines and automated scholarly metadata ingestion.
@@ -17,7 +17,7 @@ Experienced in leading cross-functional technical teams from 0-to-1 launch to sc
 
 ---
 
-### Open-Source Research & Code
+### Open-Source Code
 
 * **[evals](https://github.com/dr-armani/evals)** — Comparing different quasi-experimental methods to estimate the impact of a new manager or AI agent on outcome. Seven methods (ITS, DiD, SC, SDiD, OLS, Ridge, Lasso) tested on real sales of 45 Walmart stores with a known injected effect, over 3,780 placebo runs per method. Ridge and Lasso are the most accurate; SDiD is the least biased.  
 * **[rnn-lstm-transformer](https://github.com/dr-armani/rnn-lstm-transformer)** — Forecasting stock prices with transformers and LSTMs: a comparative analysis.
