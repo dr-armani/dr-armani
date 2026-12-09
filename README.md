@@ -20,16 +20,16 @@ Experienced in leading cross-functional technical teams from 0-to-1 launch to sc
 ### Open-Source Code
 
 **Causal Inference & Econometrics**
-* **[evals](https://github.com/dr-armani/evals)** — Comparing different quasi-experimental methods to estimate the impact of a new manager or AI agent on outcome. Seven methods (ITS, DiD, SC, SDiD, OLS, Ridge, Lasso) tested on real sales of 45 Walmart stores with a known injected effect, over 3,780 placebo runs per method. Ridge and Lasso are the most accurate; SDiD is the least biased.
-* **[SDiD](https://github.com/dr-armani/SDiD)** — Performance evaluation as causal inference: the evals methods applied to Barry Bonds' 2001 season, California's Prop 99, and a simulated sales panel, with placebo SEs, permutation p-values, and in-time placebo tests.
+* **[evals](https://github.com/dr-armani/evals)** — Measuring the impact of a new manager or AI agent: eight quasi-experimental methods (ITS, DiD, SC, SDiD, OLS, Lasso, Ridge, Ridge-λ) compared on real sales of 45 Walmart stores with a known injected effect, over 3,780 placebo runs. Ridge-λ is the most accurate; SDiD is the least biased.
+* **[quasi-experimentation](https://github.com/dr-armani/SDiD)** — The evals methods applied to Barry Bonds' 2001 season, California's Prop 99, and a simulated sales panel, with placebo standard errors, permutation p-values, and in-time placebo tests.
 * **[dimensionality-reduction](https://github.com/dr-armani/dimensionality-reduction)** — Out-of-sample comparison of stepwise regression, Lasso, genetic algorithms, PCA, and PLS on simulated and financial time-series data (R).
 * **[simple-machine-learning](https://github.com/dr-armani/simple-machine-learning)** — Notes and R code on regression asymmetry and causal inference, clustering, and outlier detection.
 
 **Machine Learning & AI**
-* **[rnn-lstm-transformer](https://github.com/dr-armani/rnn-lstm-transformer)** — Forecasting stock prices with RNNs, LSTMs, and transformers: a comparative analysis (PyTorch).
-* **[finance-rag](https://github.com/dr-armani/finance-rag)** — RAG pipeline in LangChain for M&A due diligence over contracts and financial documents, motivated by the HP–Autonomy case.
+* **[finance-rag](https://github.com/dr-armani/finance-rag)** — RAG pipeline in LangChain for M&A due diligence: retrieves cited passages from contracts and financial documents, motivated by the HP–Autonomy case.
+* **[rnn-lstm-transformer](https://github.com/dr-armani/rnn-lstm-transformer)** — Forecasting AAPL, MSFT, and GOOGL prices with RNN, LSTM, and Transformer models (PyTorch), using walk-forward validation, multiple seeds, and Diebold-Mariano tests against a naive forecast.
 * **[pytorch-deep-learning](https://github.com/dr-armani/pytorch-deep-learning)** — Evaluating neural network architectures (hidden layers, activations, capacity) against their GLM equivalents.
-* **[compare-optimizers](https://github.com/dr-armani/compare-optimizers)** — Comparing SGD, momentum, Adagrad, RMSprop, Adam, and AdamW for training a neural network.
+* **[compare-optimizers](https://github.com/dr-armani/compare-optimizers)** — Ten optimizers (SGD, Adam, AdamW, NAdam, RAdam, Lion, Adagrad, Adadelta, RMSprop, L-BFGS) training the same network from the same weights, compared on loss and time.
 * **[autonomous-inventor](https://github.com/dr-armani/autonomous-inventor)** — A Claude skill that invents hardware and automation designs through a structured process.
 
 **Database Development**
