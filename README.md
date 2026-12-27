@@ -20,6 +20,7 @@ Experienced in leading cross-functional technical teams from 0-to-1 launch to sc
 ### Open-Source Code
 
 **Causal Inference & Econometrics**
+* **[ab-test-cuped](https://github.com/dr-armani/ab-test-cuped)** — A/B testing AI agents: ten estimators (naive, ANCOVA, CUPED, Lin, CUPAC variants) compared on 500 real coding tasks with a known treatment effect, over 2,000 simulated A/B tests. With 12 covariates, ANCOVA is nearly as precise as CUPED, with much less bias.
 * **[evals](https://github.com/dr-armani/evals)** — Measuring the impact of a new manager or AI agent: eight quasi-experimental methods (ITS, DiD, SC, SDiD, OLS, Lasso, Ridge, Ridge-λ) compared on real sales of 45 Walmart stores with a known injected effect, over 3,780 placebo runs. Ridge-λ is the most accurate; SDiD is the least biased.
 * **[quasi-experimentation](https://github.com/dr-armani/quasi-experimentation)** — The evals methods applied to Barry Bonds' 2001 season, California's Prop 99, and a simulated sales panel, with placebo standard errors, permutation p-values, and in-time placebo tests.
 * **[dimensionality-reduction](https://github.com/dr-armani/dimensionality-reduction)** — Out-of-sample comparison of stepwise regression, Lasso, genetic algorithms, PCA, and PLS on simulated and financial time-series data (R).
